@@ -1,0 +1,165 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой первый лендинг</title>
+
+    <style>
+      
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #2F4F4F;
+            text-align: center;
+            animation: neon-glow 3s ease-in-out infinite;
+            color: #FFFAFA;
+        }
+
+        .hero {
+            padding: 100px 20px;
+            background: linear-gradient(135px, #2c3e50, #3498db);
+        }
+
+            .hero h1 {
+                font-size: 2.5rem;
+                margin-bottom: 20px;
+            }
+
+        .btn {
+            display: inline-block;
+            background-color: #e74c3c;
+            color: #FFFFFF;
+            padding: 16px 32px;
+            font-size: 1.1rem;
+            letter-spacing: 0.5px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(231, 76, 60, 0.3);
+        }
+
+            .btn:hover {
+                background-color: #c0392b;
+                transform: translateY(-5px) scale(1.05);
+                box-shadow: 0 12px 25px rgba(231, 76, 60, 0.5);
+                text-shadow: 0 0 8px rgba(255, 255, 255, 0.8), 0 0 20px rgba(255, 255, 255, 0.4);
+            }
+
+        .about-section {
+            padding: 80px 20px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+       
+        .projects-section {
+            padding: 80px 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .project-card {
+            background-color: #242424;
+            border: 1px solid #333;
+            border-radius: 10px;
+            padding: 25px;
+            text-align: left;
+            transition: all 0.3s ease;
+        }
+
+            .project-card h3 {
+                margin-top: 0;
+                color: #ffffff !important;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5); 
+        }
+
+     
+        .project-card p {
+            color: #e0e0e0 !important;
+        }
+
+        .card-links {
+            margin-top: 20px;
+            display: flex;
+            gap: 15px;
+        }
+
+        .card-link {
+            color: #00f2fe;
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: bold;
+            transition: opacity 0.2s;
+        }
+
+            .card-link:hover {
+                opacity: 0.7;
+            }
+
+        .project-card:hover {
+            transform: translateY(-8px);
+            border-color: #00838f;
+            box-shadow: 0 10px 30px rgba(0, 242, 254, 0.15);
+        }
+
+       
+        
+        
+    </style>
+</head>
+<body>
+
+  
+    <header class="hero">
+        <h1>Привет, я начинающий разработчик!</h1>
+        <p>Это мой самый первый сайт, который я создаю с нуля на HTML и CSS.</p>
+        <a href="#about" class="btn">Узнать больше</a>
+    </header>
+
+
+    <section id="about" class="about-section">
+        <h2>Обо мне</h2>
+        <p
+            class="text-frame">Я только начинаю свой путь в IT. Моя цель — научиться писать чистый код, создавать красивые интерфейсы и выкладывать их на GitHub.
+            Данный сайт - лишь работа для моего портфолио, пример моих начинаний в сфере IT разработки веб-сайтов, лендингов и визитных-карточек.
+        </p>
+    </section>
+
+   
+    <section id="projects" class="projects-section">
+        <h2>Мои проекты</h2>
+        <div class="projects-grid">
+
+          
+            <article class="project-card">
+                <h3>Мой первый лендинг</h3>
+                <p>Этот самый сайт-визитка с неоновой анимацией, кнопками и адаптивной сеткой.</p>
+                <div class="card-links">
+                    <a href="#" class="card-link">Код GitHub</a>                 
+                </div>
+            </article>
+
+         
+            <article class="project-card">
+                <h3>Будущий проект №2</h3>
+                <p>Здесь будет ваше следующее приложение, например, интерактивный калькулятор или список задач на JavaScript.</p>
+                <div class="card-links">
+                    <a href="#" class="card-link">Код GitHub</a>              
+                </div>
+            </article>
+
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>

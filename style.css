@@ -1,0 +1,37 @@
+
+html {
+	scroll-behavior: smooth !important;
+}
+
+
+.btn-more, .btn, a[href^="#"] {
+	display: inline-block;
+	padding: 12px 28px;
+	background-color: #7c3aed; 
+	color: #ffffff !important; 
+	font-weight: 600;
+	text-decoration: none;
+	border-radius: 6px;
+	
+	transition: all 0.3s ease;
+	
+	box-shadow: 0 4px 14px rgba(124, 58, 237, 0.3);
+}
+
+	
+	.btn-more:hover, .btn:hover, a[href^="#"]:hover {
+		background-color: #9d4edd; 
+		transform: translateY(-2px); 
+		box-shadow: 0 6px 20px rgba(157, 78, 221, 0.4); 
+	}
+
+	
+	.btn-more:active, .btn:active, a[href^="#"]:active {
+		transform: translateY(0);
+	}
+
+	.text-frame {
+	border: 2px solid #000000; 
+	padding: 15px; 
+	margin: 10px 0; 
+	}
